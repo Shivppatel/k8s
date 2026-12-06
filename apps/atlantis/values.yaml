@@ -509,7 +509,7 @@ atlantis:
   initConfig:
     # -- Install providers/plugins into a path shared with the Atlantis pod.
     enabled: false
-    image: alpine:3.24 # renovate: datasource=docker depName=alpine
+    image: alpine:3.25 # renovate: datasource=docker depName=alpine
     imagePullPolicy: IfNotPresent
     # -- SharedDir is set as env var INIT_SHARED_DIR.
     sharedDir: /plugins
