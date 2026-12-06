@@ -1,6 +1,6 @@
 dependencies:
 - name: mongodb
   repository: https://charts.bitnami.com/bitnami
-  version: 20.0.24
-digest: sha256:d8f123a91eb77b3e996e4e51b91ce71346f07024cfd0adb13e3fdc69772b075f
-generated: "2026-11-29T18:20:31.229404926Z"
+  version: 20.0.25
+digest: sha256:9211c9ededb47f410f54dc01953803d894014ae6f35b9ddbfb8858892efed654
+generated: "2026-12-06T05:23:18.994004638Z"
