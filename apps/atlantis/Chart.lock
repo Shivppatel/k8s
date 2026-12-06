@@ -1,6 +1,6 @@
 dependencies:
 - name: atlantis
   repository: https://runatlantis.github.io/helm-charts
-  version: 7.8.0
-digest: sha256:4932b0af03c8846e50af62c85a4688d78df15d86af9e5fb9b4552f9cc0e70d21
-generated: "2026-11-28T05:12:56.522636987Z"
+  version: 7.9.0
+digest: sha256:d3afb730cef3e7a4b5da9ca44fdc69b7328336145532ece38b9fdbf7c8fcedf9
+generated: "2026-12-05T23:22:38.595786281Z"

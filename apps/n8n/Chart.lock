@@ -1,6 +1,6 @@
 dependencies:
 - name: n8n
   repository: https://community-charts.github.io/helm-charts
-  version: 1.24.43
-digest: sha256:98a425254a3b2853119a4b368abf0e71fd1482d1a8ab7aedd97f0d31ccfcde0b
-generated: "2026-10-04T06:01:04.488996205Z"
+  version: 1.24.44
+digest: sha256:0168b926f23d6b7b1a2ec930feedc1ab899d329c57a0c39a4212f7807fe35a91
+generated: "2026-12-05T23:23:20.322343366Z"
