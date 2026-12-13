@@ -1,6 +1,6 @@
 dependencies:
 - name: teslamate
   repository: https://charts.egeback.se
-  version: 3.0.2
-digest: sha256:bbbafa585fe6f5620395daeaf2e9d1a4edc4b5c5e087e720f273f7f71e386914
-generated: "2026-12-10T05:16:05.274890229Z"
+  version: 3.0.3
+digest: sha256:d63fd8a67f6d58a4f6968415b27ff6536e90a868a746a3a2bdfa313bd44416da
+generated: "2026-12-13T19:47:29.323440497Z"
