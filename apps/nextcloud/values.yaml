@@ -62,5 +62,6 @@ nextcloud:
         }
       ]
   persistence:
+    size: 20Gi
     enabled: true
     # using default storageclass (longhorn) for core files and the data directory
