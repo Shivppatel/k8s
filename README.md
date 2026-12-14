@@ -110,7 +110,7 @@ broader claim about Kubernetes Secret or etcd storage.
 
 [Longhorn](apps/longhorn/) provides block storage with a two-replica default
 and an explicit one-replica class for data with a different durability/cost
-tradeoff. [MinIO](apps/minio/) is a single instance on a 40 Gi two-replica Longhorn
+tradeoff. [MinIO](apps/minio/) is a single instance on a 56 Gi two-replica Longhorn
 volume and is not described as a distributed object store. The shared
 [media library](apps/jellyfin/README.md) is a 200 Gi single-replica Longhorn
 `ReadWriteMany` volume, sized for a few titles at a time. Immich is scaled to
