@@ -313,3 +313,4 @@ renovate.json               # Helm dependency update policy
 
 Normal application changes should flow through Git and Argo CD. Cluster
 bootstrap and documented break-glass operations are explicit exceptions.
+The [Nextcloud chart](apps/nextcloud/values.yaml) requests a 20 Gi Longhorn volume for application files and user data.
