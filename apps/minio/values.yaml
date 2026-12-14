@@ -17,7 +17,7 @@ minio:
   persistence:
     enabled: true
     storageClass: longhorn
-    size: 20Gi
+    size: 40Gi
     accessModes:
       - ReadWriteOnce
   console:
