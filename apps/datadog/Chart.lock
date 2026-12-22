@@ -1,6 +1,6 @@
 dependencies:
 - name: datadog-operator
   repository: https://helm.datadoghq.com
-  version: 2.33.0
-digest: sha256:6f3ae5fcb5078f9d02d591a4e97a271f0a0f8fbd3f27fa9dcff500f505d03537
-generated: "2026-11-20T06:25:33.03512409Z"
+  version: 2.34.0
+digest: sha256:366dc8476c0a6b461d6e65d7a3f3a1943d0a2333a8f92f58f37305f693980f1d
+generated: "2026-12-22T20:17:02.439335979Z"
