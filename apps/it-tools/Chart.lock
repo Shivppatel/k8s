@@ -1,6 +1,6 @@
 dependencies:
 - name: it-tools
   repository: https://charts.jeffresc.dev
-  version: 0.2.0
-digest: sha256:d15ae647e796e470777ca646e9875acfa7650d7e31c3a245bba057e60862ecea
-generated: "2026-04-04T04:42:54.7202261Z"
+  version: 0.2.1
+digest: sha256:28ddd43b1c7410d7b23a9a24a95a9820897105cde3a9245e61d8d8b028777d6e
+generated: "2026-12-30T08:39:39.814357563Z"
